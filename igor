@@ -20,13 +20,11 @@
     </style>
 </head>
 <body>
-
     <header>
         <h1>CLSP Academy</h1>
         <p>Excelência em ensino clínico e científico. Transforme sua prática profissional com segurança, conforto e controle da ansiedade.</p>
         <a href="https://wa.me/5511999999999" class="btn" target="_blank">Falar com a Coordenação</a>
     </header>
-
     <div class="container">
         <div class="grid">
             <div class="card">
@@ -39,10 +37,9 @@
             </div>
         </div>
     </div>
-
     <footer>
-        <p>© 2026 CLSP Academy. Todos os direitos reservados.</p>
+        <p>&copy; 2026 CLSP Academy. Todos os direitos reservados.</p>
     </footer>
-
 </body>
+</html>
 </html>
